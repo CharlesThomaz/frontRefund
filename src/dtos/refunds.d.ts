@@ -1,0 +1,25 @@
+
+
+
+type RefundApiResponse = {
+    id: string
+    name: string
+    category: CategoriesApiEnum
+    amount: number
+    filename: string
+    user: {
+        name: string
+    }
+
+}
+
+
+type RefundsPaginationApiResponse = {
+    refunds: RefundApiResponse[],
+    pagination: {
+        page: number,
+        perPage: number,
+        totalRecords: number,
+        totalPages: number
+    }
+}
